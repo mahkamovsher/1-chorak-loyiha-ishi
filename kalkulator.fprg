@@ -1,0 +1,71 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="kol"/>
+        <attribute name="authors" value="User"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-17 05:08:14 "/>
+        <attribute name="created" value="VXNlcjtERVNLVE9QLUxEVFA1NVI7MjAyNi0xMi0xNzsiMDM6NTE6NTkgIjsyNjkz"/>
+        <attribute name="edited" value="VXNlcjtERVNLVE9QLUxEVFA1NVI7MjAyNi0xMi0xNzsiMDU6MDg6MTQgIjsyOzI3OTc="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, n" type="Real" array="False" size=""/>
+            <declare name="amal, davom" type="String" array="False" size=""/>
+            <assign variable="davom" expression="&quot;ha&quot;"/>
+            <while expression="davom == &quot;ha&quot;">
+                <output expression="&quot;A sonni kiriting&quot;" newline="True"/>
+                <input variable="a"/>
+                <output expression="&quot;B sonni kiriting&quot;" newline="True"/>
+                <input variable="b"/>
+                <output expression="&quot;Amalni kiriting&quot;" newline="True"/>
+                <input variable="amal"/>
+                <while expression="amal != &quot;+&quot; and amal != &quot;-&quot; and amal != &quot;*&quot; and amal != &quot;/&quot;">
+                    <output expression="&quot;Amal notog'ri kiritildi qaytadan kiriting&quot;" newline="True"/>
+                    <input variable="amal"/>
+                </while>
+                <if expression="amal == &quot;+&quot;">
+                    <then>
+                        <assign variable="n" expression="a+b"/>
+                    </then>
+                    <else>
+                        <if expression="amal == &quot;-&quot;">
+                            <then>
+                                <assign variable="n" expression="a-b"/>
+                            </then>
+                            <else>
+                                <if expression="amal == &quot;*&quot;">
+                                    <then>
+                                        <assign variable="n" expression="a*b"/>
+                                    </then>
+                                    <else>
+                                        <if expression="amal == &quot;/&quot;">
+                                            <then>
+                                                <if expression="b == 0">
+                                                    <then>
+                                                        <output expression="&quot;Sonni 0 ga bolib bolmaydi!&quot;" newline="True"/>
+                                                    </then>
+                                                    <else>
+                                                        <assign variable="n" expression="a/b"/>
+                                                    </else>
+                                                </if>
+                                            </then>
+                                            <else>
+                                                <output expression="&quot;Amal notogri kiritildi&quot;" newline="True"/>
+                                            </else>
+                                        </if>
+                                    </else>
+                                </if>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+                <output expression="&quot;Natija: &quot; &amp; n" newline="True"/>
+                <output expression="&quot;Davom etasizmi ?&quot;" newline="True"/>
+                <input variable="davom"/>
+            </while>
+            <output expression="&quot;Ish tugadi&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
